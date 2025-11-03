@@ -1,0 +1,25 @@
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  padding: 15px;
+  border: 1px solid #000000;
+  border-radius: 10px;
+  text-align: center;
+}
+.dark-mode {
+  background-color: #000000;
+  color: #ffffff;
+}
+.button {
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 10px;
+  font-family: 'Roboto';
+}
+.heading {
+  font-family: 'Roboto';
+}
